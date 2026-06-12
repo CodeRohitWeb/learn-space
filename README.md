@@ -35,3 +35,5 @@ Access application at http://localhost:5174.
 ## License
 
 MIT License
+
+<!-- Course API docs -->
