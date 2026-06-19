@@ -3,3 +3,5 @@
 <!-- Search filter -->
 
 <!-- Category selector -->
+
+<!-- Completion toggle -->
